@@ -1,6 +1,7 @@
 # Readings: Network Segmentation
 
-## Reading & Resources [CIDR Block Notation Explained in 2 Minutes](https://medium.com/@acropoiesis/cidr-block-notation-explained-in-2-minutes-1010ec0dbc15)
+## Reading & Resources 
+[CIDR Block Notation Explained in 2 Minutes](https://medium.com/@acropoiesis/cidr-block-notation-explained-in-2-minutes-1010ec0dbc15)
 
 ## Why is this important?
 - Learning how a network is set up will help if there are any communication issues, so understanding this can help with troubleshooting and optimization of a network. 
