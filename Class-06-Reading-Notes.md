@@ -3,6 +3,7 @@
 # Reading & Resource [Network Address Translation (NAT)](https://www.geeksforgeeks.org/network-address-translation-nat/)
 
 # Why is this important?
+-
 
 # What is the main purpose for implementing NAT on a network?
 -
