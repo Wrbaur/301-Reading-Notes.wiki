@@ -14,7 +14,7 @@
 1. Deny - Any traffic that is not intended to the virtual network adapter of the VM is hidden from the VM. This option is set by default.
 2. Allow VMs - All traffic is hidden from the VM network adapter except the traffic transmitted to and from other VMs.
 3. Allow all - There are no restrictions in this mode. A VM network adapter can see all incoming and outgoing traffic.
-(source)[https://www.nakivo.com/blog/virtualbox-network-setting-guide/]
+[source](https://www.nakivo.com/blog/virtualbox-network-setting-guide/)
 
 # What is Port Forwarding?
 - When traffic is intercepted on it say to the correct place but also redirect it to different IPs and ports. 
