@@ -1,9 +1,9 @@
-# Readings: Traffic Mirroring
+# Traffic Mirroring
 
 ## Reading & Resources
  [How to capture network traffic? SPAN vs TAP](https://accedian.com/blog/capture-network-traffic-span-vs-tap/)
 
-# Why is this important 
+## Why is this important 
 - This helps with monitoring networks for security threats and responding to them. It can help detect cyber threats and analyze the network and more
 
 ## What are the differences between SPAN and TAP?
