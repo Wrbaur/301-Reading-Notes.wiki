@@ -3,7 +3,7 @@
 ## Reading & Resource [Computer Network - AAA (Authentication, Authorization and Accounting)](https://www.geeksforgeeks.org/computer-network-aaa-authentication-authorization-and-accounting/)
 
 ## Why is this important?
--
+- This subject is important as it provides different ways users are authenticated for a system and is a form of security for a network.
 
 ## Explain each of the three A’s as you would to a non-technical family member. Use an analogy or a story.
 1. Authentication - verify a user and their access to the network, This is like giving your ID to get into a work building.
