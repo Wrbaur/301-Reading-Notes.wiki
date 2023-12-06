@@ -3,7 +3,8 @@
 ## Reading & Resources
  [How to capture network traffic? SPAN vs TAP](https://accedian.com/blog/capture-network-traffic-span-vs-tap/)
 
-Why is this important 
+# Why is this important 
+- This subject is important as it provides different ways users are authenticated for a system and is a form of security for a network. 
 
 ## What are the differences between SPAN and TAP?
 -
