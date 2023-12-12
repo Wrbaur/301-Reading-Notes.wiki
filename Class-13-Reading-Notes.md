@@ -27,7 +27,7 @@ AD RMS - * * Rights Management services
 - Simplicity: Centrally manages user identities, reducing operational costs.
 - Resiliency: Supports redundancy and data replication for high availability.
 - Integration with Azure AD: Facilitates control over cloud-based and on-premises resources
-Source - Chat GPT
+- (Source - Chat GPT)
 
 
 Videos
