@@ -26,7 +26,8 @@ AD RMS - * * Rights Management services
 - Extensibility: Easily organizes data to align with organizational structure.
 - Simplicity: Centrally manages user identities, reducing operational costs.
 - Resiliency: Supports redundancy and data replication for high availability.
-- Integration with Azure AD: Facilitates control over cloud-based and on-premises 
+- Integration with Azure AD: Facilitates control over cloud-based and on-premises resources
+Source - Chat GPT
 
 
 Videos
