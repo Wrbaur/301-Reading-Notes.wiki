@@ -1,7 +1,6 @@
 # Active Directory
 
-## Reading
- & Resource [What is Active Directory?](https://www.cyberark.com/what-is/active-directory/) And Chat GPT
+## Reading & Resource [What is Active Directory?](https://www.cyberark.com/what-is/active-directory/) And Chat GPT
 
 ## Why is this important 
 - Because Active Directory is a central place that manages users, access controls, and authentication. Having a good understanding of it will aid in securing identity info, access policies, and addressing security protocols 
